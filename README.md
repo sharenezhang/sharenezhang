@@ -1,3 +1,3 @@
--Hi, I’m @sharenezhang
--email: sharenezhang@gmail.com
+- Hi, I’m @sharenezhang
+- email: sharenezhang@gmail.com
 
